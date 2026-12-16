@@ -1,0 +1,21 @@
+{
+  "name": "@mvpdoers/npm-monitor",
+  "version": "1.0.0",
+  "description": "Wysyła do aplikacji Monitor (MVPdoers) raport o wersji Node.js, bazie danych i zainstalowanych paczkach npm po instalacji zależności.",
+  "license": "UNLICENSED",
+  "private": false,
+  "bin": {
+    "mvpdoers-monitor": "bin/mvpdoers-monitor.js"
+  },
+  "files": [
+    "bin",
+    "lib",
+    "README.md"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "test": "node --test test/"
+  }
+}
